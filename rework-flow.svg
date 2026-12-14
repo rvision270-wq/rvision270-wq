@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="170" viewBox="0 0 1280 170" role="img" aria-label="Custom Rework module flow">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1f3a"/><stop offset="1" stop-color="#0f5e63"/></linearGradient>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5eead4"/></marker></defs>
+<rect width="1280" height="170" rx="16" fill="url(#bg)"/>
+<g font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" text-anchor="middle">
+<rect x="50" y="45" width="250" height="80" rx="10" fill="#ffffff" fill-opacity="0.08" stroke="#5eead4" stroke-width="1.6"/><text x="175.0" y="82.0" fill="#ffffff" font-size="16" font-weight="600">Rework order</text><text x="175.0" y="102.0" fill="#99f6e4" font-size="13">created</text>
+<path d="M302 85 L357 85" fill="none" stroke="#5eead4" stroke-width="2" marker-end="url(#a)"/>
+<rect x="360" y="45" width="250" height="80" rx="10" fill="#ffffff" fill-opacity="0.08" stroke="#5eead4" stroke-width="1.6"/><text x="485.0" y="82.0" fill="#ffffff" font-size="16" font-weight="600">Materials consumed</text><text x="485.0" y="102.0" fill="#99f6e4" font-size="13">and posted</text>
+<path d="M612 85 L667 85" fill="none" stroke="#5eead4" stroke-width="2" marker-end="url(#a)"/>
+<rect x="670" y="45" width="250" height="80" rx="10" fill="#ffffff" fill-opacity="0.08" stroke="#5eead4" stroke-width="1.6"/><text x="795.0" y="82.0" fill="#ffffff" font-size="16" font-weight="600">Status tracked</text><text x="795.0" y="102.0" fill="#99f6e4" font-size="13">through the process</text>
+<path d="M922 85 L977 85" fill="none" stroke="#5eead4" stroke-width="2" marker-end="url(#a)"/>
+<rect x="980" y="45" width="250" height="80" rx="10" fill="#5eead4" fill-opacity="0.16" stroke="#5eead4" stroke-width="1.6"/><text x="1105.0" y="82.0" fill="#ffffff" font-size="16" font-weight="600">Rework reports</text><text x="1105.0" y="102.0" fill="#99f6e4" font-size="13">for operations</text>
+</g></svg>

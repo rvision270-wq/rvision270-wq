@@ -27,33 +27,7 @@ Today I own Business Central end to end for India and US operations at a health-
 
 A reference pattern for connecting Business Central with the systems around it: external platforms talk to an integration layer, and only clean API calls reach the ERP.
 
-```mermaid
-flowchart LR
-    subgraph EXT["External platforms"]
-        CRM["CRM"]
-        HMS["Hospital management system"]
-        DEV["Device / monitoring platform"]
-    end
-
-    subgraph MID["Integration layer · Azure"]
-        AF["Azure Functions"]
-        LA["Logic Apps"]
-        SB[("Service Bus")]
-    end
-
-    subgraph BC["Dynamics 365 Business Central"]
-        API["API pages · OData v4 · REST"]
-        AL["AL extensions<br/>events · codeunits"]
-        DATA[("Sales · inventory · finance")]
-    end
-
-    CRM <--> AF
-    HMS <--> LA
-    DEV --> SB --> AF
-    AF <--> API
-    LA <--> API
-    API --> AL --> DATA
-```
+<p align="center"><img src="./architecture.svg" width="100%" alt="Reference architecture for integrating Business Central" /></p>
 
 **Design rules I follow**
 
@@ -69,16 +43,7 @@ flowchart LR
 
 ## 🚀 Delivery pipeline
 
-```mermaid
-flowchart LR
-    A["Requirements &<br/>solution design"] --> B["AL development<br/>Docker BC sandbox"]
-    B --> C["Git · Azure DevOps<br/>CI/CD build"]
-    C --> D["Deploy to<br/>BC sandbox"]
-    D --> E["UAT with<br/>business users"]
-    E --> F["Production<br/>go-live"]
-    F --> G["Telemetry &<br/>support"]
-    G -. "feedback" .-> A
-```
+<p align="center"><img src="./pipeline.svg" width="100%" alt="Delivery pipeline from requirements to go-live" /></p>
 
 ---
 
@@ -98,12 +63,7 @@ Employer names, data and code are left out on purpose. Details are available on 
 
 ### Example flow: custom Rework module
 
-```mermaid
-flowchart LR
-    R["Rework order<br/>created"] --> M["Materials consumed<br/>and posted"]
-    M --> S["Status tracked<br/>through the process"]
-    S --> REP["Rework reports<br/>for operations"]
-```
+<p align="center"><img src="./rework-flow.svg" width="100%" alt="Custom Rework module flow" /></p>
 
 ---
 

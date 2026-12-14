@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="480" viewBox="0 0 1280 480" role="img" aria-label="Reference architecture: integrating Business Central">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1f3a"/><stop offset="1" stop-color="#0f5e63"/></linearGradient>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5eead4"/></marker></defs>
+<rect width="1280" height="480" rx="16" fill="url(#bg)"/>
+<g font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" text-anchor="middle">
+<rect x="30" y="40" width="320" height="410" rx="14" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.18" stroke-dasharray="6 5"/><text x="190.0" y="70" fill="#5eead4" font-size="13" font-weight="700" letter-spacing="2">EXTERNAL PLATFORMS</text>
+<rect x="420" y="40" width="320" height="410" rx="14" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.18" stroke-dasharray="6 5"/><text x="580.0" y="70" fill="#5eead4" font-size="13" font-weight="700" letter-spacing="2">INTEGRATION LAYER · AZURE</text>
+<rect x="810" y="40" width="440" height="410" rx="14" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.18" stroke-dasharray="6 5"/><text x="1030.0" y="70" fill="#5eead4" font-size="13" font-weight="700" letter-spacing="2">DYNAMICS 365 BUSINESS CENTRAL</text>
+<rect x="70" y="110" width="240" height="64" rx="10" fill="#ffffff" fill-opacity="0.08" stroke="#5eead4" stroke-width="1.6"/><text x="190.0" y="148.0" fill="#ffffff" font-size="16" font-weight="600">CRM</text>
+<rect x="70" y="230" width="240" height="64" rx="10" fill="#ffffff" fill-opacity="0.08" stroke="#5eead4" stroke-width="1.6"/><text x="190.0" y="259.0" fill="#ffffff" font-size="16" font-weight="600">Device / monitoring</text><text x="190.0" y="279.0" fill="#99f6e4" font-size="13">platform</text>
+<rect x="70" y="350" width="240" height="64" rx="10" fill="#ffffff" fill-opacity="0.08" stroke="#5eead4" stroke-width="1.6"/><text x="190.0" y="379.0" fill="#ffffff" font-size="16" font-weight="600">Hospital management</text><text x="190.0" y="399.0" fill="#99f6e4" font-size="13">system</text>
+<rect x="460" y="110" width="240" height="64" rx="10" fill="#ffffff" fill-opacity="0.08" stroke="#5eead4" stroke-width="1.6"/><text x="580.0" y="148.0" fill="#ffffff" font-size="16" font-weight="600">Azure Functions</text>
+<rect x="460" y="230" width="240" height="64" rx="10" fill="#ffffff" fill-opacity="0.08" stroke="#5eead4" stroke-width="1.6"/><text x="580.0" y="259.0" fill="#ffffff" font-size="16" font-weight="600">Service Bus</text><text x="580.0" y="279.0" fill="#99f6e4" font-size="13">message queue</text>
+<rect x="460" y="350" width="240" height="64" rx="10" fill="#ffffff" fill-opacity="0.08" stroke="#5eead4" stroke-width="1.6"/><text x="580.0" y="388.0" fill="#ffffff" font-size="16" font-weight="600">Logic Apps</text>
+<rect x="870" y="110" width="320" height="64" rx="10" fill="#5eead4" fill-opacity="0.16" stroke="#5eead4" stroke-width="1.6"/><text x="1030.0" y="139.0" fill="#ffffff" font-size="16" font-weight="600">API pages</text><text x="1030.0" y="159.0" fill="#99f6e4" font-size="13">OData v4 · REST</text>
+<rect x="870" y="230" width="320" height="64" rx="10" fill="#ffffff" fill-opacity="0.08" stroke="#5eead4" stroke-width="1.6"/><text x="1030.0" y="259.0" fill="#ffffff" font-size="16" font-weight="600">AL extensions</text><text x="1030.0" y="279.0" fill="#99f6e4" font-size="13">events · codeunits</text>
+<rect x="870" y="350" width="320" height="64" rx="10" fill="#ffffff" fill-opacity="0.08" stroke="#5eead4" stroke-width="1.6"/><text x="1030.0" y="379.0" fill="#ffffff" font-size="16" font-weight="600">Business data</text><text x="1030.0" y="399.0" fill="#99f6e4" font-size="13">sales · inventory · finance</text>
+<path d="M312 142.0 L456 142.0" fill="none" stroke="#5eead4" stroke-width="2" marker-end="url(#a)" marker-start="url(#a)"/>
+<path d="M312 262.0 L456 262.0" fill="none" stroke="#5eead4" stroke-width="2" marker-end="url(#a)"/>
+<path d="M312 382.0 L456 382.0" fill="none" stroke="#5eead4" stroke-width="2" marker-end="url(#a)" marker-start="url(#a)"/>
+<path d="M580 228 L580 178" fill="none" stroke="#5eead4" stroke-width="2" marker-end="url(#a)"/>
+<path d="M702 142.0 L866 142.0" fill="none" stroke="#5eead4" stroke-width="2" marker-end="url(#a)" marker-start="url(#a)"/>
+<path d="M702 382.0 C790 382.0 790 158.0 866 158.0" fill="none" stroke="#5eead4" stroke-width="2" marker-end="url(#a)" marker-start="url(#a)"/>
+<path d="M1030 176 L1030 226" fill="none" stroke="#5eead4" stroke-width="2" marker-end="url(#a)"/>
+<path d="M1030 296 L1030 346" fill="none" stroke="#5eead4" stroke-width="2" marker-end="url(#a)"/>
+</g></svg>
